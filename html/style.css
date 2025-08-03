@@ -1,0 +1,77 @@
+.puzzle-box {
+    max-width: 100px;
+    min-width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    float: left;
+    border: 1px solid #000;
+}
+
+.box-0 {
+    background-color:burlywood;
+}
+
+.box-1 {
+    background-color:antiquewhite;
+}
+
+.box-2 {
+    background-color:cornflowerblue;
+}
+.box-3 {
+    background-color:deeppink;
+}
+.box-4 {
+    background-color:burlywood;
+}
+.box-5 {
+    background-color:darkolivegreen;
+}
+.box-6 {
+    background-color:whitesmoke;
+}
+.box-7 {
+    background-color:crimson;
+}
+.box-8 {
+    background-color:slateblue;
+}
+.box-9 {
+    background-color:cadetblue;
+}
+.box-10 {
+    background-color:chartreuse;
+}
+.box-11 {
+    background-color:brown;
+}
+.box-12 {
+    background-color:blue;
+}
+
+.box-12 {
+    background-color:teal;
+}
+.box-13 {
+    background-color:thistle;
+}
+.box-14 {
+    background-color:tomato;
+}
+.box-16 {
+    background-color:yellowgreen;
+}
+
+.dot {
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 60px;
+    min-width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.puzzle-container {
+    margin-left: 300px;
+}
